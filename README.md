@@ -5,24 +5,24 @@ A script to convert Aseprite images to TI-8X calculator bitmaps
 
 First, make sure that your Aseprite drawing is set to indexed color mode, and that you've placed the lua file in the scripts folder.
 
-![](ti-8x0.png)
+![](img/ti-8x0.png)
 
 
 Run the script
 
-![](ti-8x1.png)
+![](img/ti-8x1.png)
 
 
 Choose the destination
 
-![](ti-8x2.png)
+![](img/ti-8x2.png)
 
 
 The data is saved as a raw .inc file
 
-![](ti-8x3.png)
+![](img/ti-8x3.png)
 
 
 Include it in your assembly file
 
-![](ti-8z4.png.png)
+![](img/ti-8z4.png.png)
