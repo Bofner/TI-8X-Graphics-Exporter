@@ -26,3 +26,6 @@ The data is saved as a raw .inc file
 Include it in your assembly file
 
 ![](img/ti-8z4.png.png)
+
+
+I've added a custom Column Sprite export as well. This will all be documented in a future README update, so just sit tight!
