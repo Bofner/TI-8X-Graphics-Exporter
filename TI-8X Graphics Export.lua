@@ -146,7 +146,7 @@ local function writeBitmapToIncFile(file, bitmapData, sprite)
 
     local bitmapFile = io.open(file, "w")
     -- Header comment message
-    bitmapFile:write("; Bitmap file for use with TI-8X Z80 Assembly programs\n; By Steelfinger Studios\n \n")
+    bitmapFile:write("; Bitmap file for use with TI-8X Z80 Assembly programs\n; Export Script by Steelfinger Studios\n \n")
     -- Copy map data to Inc File
     local rowByte = 1
     -- Beginning of the first row of tiles
